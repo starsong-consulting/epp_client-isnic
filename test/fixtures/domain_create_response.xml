@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000">
+      <msg>Command completed successfully</msg>
+    </result>
+    <resData>
+      <domain:creData xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+        <domain:name>newdomain.is</domain:name>
+        <domain:crDate>2024-06-15T10:00:00Z</domain:crDate>
+        <domain:exDate>2025-06-15T10:00:00Z</domain:exDate>
+      </domain:creData>
+    </resData>
+    <extension>
+      <is-ext-account:account xmlns:is-ext-account="urn:is.isnic:xml:ns:is-ext-account-1.0">
+        <is-ext-account:balance>45000</is-ext-account:balance>
+        <is-ext-account:currency>ISK</is-ext-account:currency>
+      </is-ext-account:account>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>SRV-12345</svTRID>
+    </trID>
+  </response>
+</epp>

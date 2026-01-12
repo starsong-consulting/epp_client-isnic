@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<epp xmlns="urn:ietf:params:xml:ns:epp-1.0">
+  <response>
+    <result code="1000">
+      <msg>Command completed successfully</msg>
+    </result>
+    <resData>
+      <domain:infData xmlns:domain="urn:ietf:params:xml:ns:domain-1.0">
+        <domain:name>example.is</domain:name>
+        <domain:roid>EXAMPLE-IS</domain:roid>
+        <domain:status s="ok"/>
+        <domain:registrant>IS-CONTACT-1</domain:registrant>
+        <domain:clID>registrar-1</domain:clID>
+        <domain:crDate>2024-01-01T00:00:00Z</domain:crDate>
+        <domain:exDate>2025-01-01T00:00:00Z</domain:exDate>
+      </domain:infData>
+    </resData>
+    <extension>
+      <is-ext-domain:infData xmlns:is-ext-domain="urn:is.isnic:xml:ns:is-ext-domain-1.0">
+        <is-ext-domain:zoneContact>IS-ZONE-1</is-ext-domain:zoneContact>
+      </is-ext-domain:infData>
+    </extension>
+    <trID>
+      <clTRID>ABC-12345</clTRID>
+      <svTRID>SRV-12345</svTRID>
+    </trID>
+  </response>
+</epp>
