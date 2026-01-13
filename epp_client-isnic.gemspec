@@ -4,13 +4,13 @@ Gem::Specification.new do |spec|
   spec.name = "epp_client-isnic"
   spec.version = "0.1.0"
   spec.authors = ["Teal Bauer"]
-  spec.email = ["rubygems@teal.is"]
+  spec.email = ["oss-epp@starsong.eu"]
 
   spec.summary = "ISNIC EPP extension for epp_client"
   spec.description = "Provides ISNIC (Iceland NIC) specific EPP extensions " \
                      "including prepaid card payment for domain operations and " \
                      "contact type extensions (person/role)."
-  spec.homepage = "https://github.com/teal/epp_client-isnic"
+  spec.homepage = "https://github.com/starsong-consulting/epp_client-isnic"
   spec.license = "Apache-2.0"
   spec.required_ruby_version = ">= 3.1.0"
 
@@ -32,4 +32,6 @@ Gem::Specification.new do |spec|
 
   spec.add_development_dependency "minitest", "~> 5.0"
   spec.add_development_dependency "rake", "~> 13.0"
+
+  spec.metadata["rubygems_mfa_required"] = "true"
 end
