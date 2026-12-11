@@ -153,6 +153,11 @@ module EppClient
         parse_account_balance(response, result)
       end
 
+      # Parse contact:create response (account balance after payment)
+      def parse_contact_create(response, result)
+        parse_account_balance(response, result)
+      end
+
       # Parse poll messages for ISNIC-specific content
       def parse_poll(response, result)
         # Check for account extension (prepaid balance info)
